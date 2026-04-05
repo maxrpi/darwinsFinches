@@ -1,0 +1,50 @@
+{
+  "num_games": 5000,
+  "winner_counts": {
+    "Cactus Finch": 710,
+    "Grey Warbler Finch": 248,
+    "Large Tree Finch": 1850,
+    "Small Tree Finch": 1379,
+    "Vampire Finch": 146,
+    "Vegetarian Finch": 30,
+    "Woodpecker Finch": 637
+  },
+  "winner_rates": {
+    "Cactus Finch": 0.142,
+    "Grey Warbler Finch": 0.0496,
+    "Large Tree Finch": 0.37,
+    "Small Tree Finch": 0.2758,
+    "Vampire Finch": 0.0292,
+    "Vegetarian Finch": 0.006,
+    "Woodpecker Finch": 0.1274
+  },
+  "species_extinction_rates": {
+    "Cactus Finch": 0.0272,
+    "Grey Warbler Finch": 0.1212,
+    "Large Ground Finch": 0.3894,
+    "Large Tree Finch": 0.0044,
+    "Medium Ground Finch": 0.3888,
+    "Small Tree Finch": 0.0066,
+    "Vampire Finch": 0.0546,
+    "Vegetarian Finch": 0.0416,
+    "Woodpecker Finch": 0.0088
+  },
+  "species_mean_final_population": {
+    "Cactus Finch": 39.0348,
+    "Grey Warbler Finch": 12.4986,
+    "Large Ground Finch": 4.1188,
+    "Large Tree Finch": 87.2278,
+    "Medium Ground Finch": 4.1284,
+    "Small Tree Finch": 88.3472,
+    "Vampire Finch": 24.2602,
+    "Vegetarian Finch": 24.1482,
+    "Woodpecker Finch": 67.9924
+  },
+  "mean_total_population": 351.7564,
+  "mean_surviving_species": 7.9574,
+  "fraction_games_with_any_extinction": 0.5044,
+  "fraction_games_with_half_or_more_species_extinct": 0.003,
+  "fraction_games_with_dominant_species_over_40pct": 0.502,
+  "mean_dominance_ratio": 0.424336910938822,
+  "mean_first_extinction_round": 7.181601903251388
+}

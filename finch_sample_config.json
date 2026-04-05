@@ -1,0 +1,51 @@
+{
+  "rounds": 10,
+  "initial_population": 10,
+  "rounding": "floor",
+  "draw_mode": "deck",
+  "event_counts": {
+    "Everything is Fine": 2,
+    "Conservation": 1,
+    "Drought": 2,
+    "Dry Weather": 1,
+    "Fewer Seeds": 1,
+    "Floods": 1,
+    "Food is Scarce": 1,
+    "Helpful Mutation": 1,
+    "Incubation Time": 1,
+    "Insects Decline": 1,
+    "More Flowers": 1,
+    "Ocean Levels Rise": 0,
+    "Owls and Hawks Soar": 1,
+    "Parasitic Fly": 1,
+    "Predators Decline": 1,
+    "Rain, Rain Go Away": 1,
+    "Tree Finches Unite": 0,
+    "Veggies Split": 0
+  },
+  "effects": {
+    "Food is Scarce": {
+      "mode": "list",
+      "favored_species": [
+        "Vampire Finch",
+        "Woodpecker Finch",
+        "Small Tree Finch",
+        "Cactus Finch",
+        "Vegetarian Finch"
+      ]
+    },
+    "Helpful Mutation": {
+      "num_winners": 1,
+      "diet_additions": [
+        "fruit"
+      ],
+      "habitat_additions": [
+        "scrub"
+      ],
+      "protect_predators": [
+        "owls",
+        "hawks"
+      ]
+    }
+  }
+}
